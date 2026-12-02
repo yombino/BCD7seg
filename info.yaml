@@ -16,24 +16,25 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
- ui[0]: "z (bit 0)"
- ui[1]: "y (bit 1)"
- ui[2]: "x (bit 2)" 
- ui[3]: "w (bit 3)"
- ui[4]: ""
- ui[5]: ""
- ui[6]: ""
- ui[7]: ""
+  ui[0]: "z (bit 0)"
+  ui[1]: "y (bit 1)"
+  ui[2]: "x (bit 2)"
+  ui[3]: "w (bit 3)"
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
 
   # Outputs
- uo[0]: "SEG_A"
- uo[1]: "SEG_B"
- uo[2]: "SEG_C"
- uo[3]: "SEG_D"
- uo[4]: "SEG_E"
- uo[5]: "SEG_F"
- uo[6]: "SEG_G"
- uo[7]: "Y0_DP"
+  uo[0]: "SEG_A"
+  uo[1]: "SEG_B"
+  uo[2]: "SEG_C"
+  uo[3]: "SEG_D"
+  uo[4]: "SEG_E"
+  uo[5]: "SEG_F"
+  uo[6]: "SEG_G"
+  uo[7]: "Y0_DP"
+
   # Bidirectional pins
   uio[0]: ""
   uio[1]: ""
